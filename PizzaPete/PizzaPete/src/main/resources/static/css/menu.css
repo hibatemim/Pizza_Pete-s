@@ -867,3 +867,752 @@ html[dir="rtl"] .atelier-receipt-lines .atelier-topping-summary strong { text-al
         font-size: 12px;
     }
 }
+
+/* =========================================
+   PIZZA PETE'S - DARK PREMIUM GOLD THEME
+   Add this block at the END of menu.css
+========================================= */
+
+:root {
+    --pizza-dark: #171310;
+    --pizza-card: #211c17;
+    --pizza-card-light: #29221b;
+    --pizza-gold: #c49a55;
+    --pizza-beige: #d5ae6b;
+    --pizza-cream: #f6eee4;
+    --pizza-muted: #b6a895;
+    --pizza-border: rgba(196, 154, 85, .25);
+}
+
+/* MAIN BACKGROUND */
+
+body:has(.products-section),
+.menu-page,
+.standalone-page {
+    background: var(--pizza-dark) !important;
+    color: var(--pizza-cream) !important;
+}
+
+/* HERO */
+
+.menu-page .menu-hero {
+    background:
+        linear-gradient(rgba(15, 12, 9, .72), rgba(15, 12, 9, .88)),
+        url('/images/hero/home-poster.png') center/cover no-repeat;
+}
+
+.menu-page .menu-eyebrow,
+.menu-page .menu-hero .hero-label {
+    color: var(--pizza-gold);
+}
+
+.menu-page .menu-hero h1 span {
+    color: var(--pizza-beige);
+}
+
+.menu-page .menu-hero p:not(.menu-eyebrow) {
+    color: #ded2c2;
+}
+
+.menu-page .menu-hero-button {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+}
+
+.menu-page .menu-hero-button:hover {
+    background: var(--pizza-beige);
+}
+
+/* NAVIGATION AND FILTERS */
+
+.menu-page .menu-navigation {
+    background: rgba(23, 19, 16, .96);
+    border-bottom: 1px solid var(--pizza-border);
+}
+
+.menu-page .menu-small-title {
+    color: var(--pizza-muted);
+}
+
+.menu-page .menu-filters {
+    background: transparent;
+}
+
+.menu-page .filter-btn {
+    background: var(--pizza-card);
+    color: var(--pizza-cream);
+    border-color: var(--pizza-border);
+}
+
+.menu-page .filter-btn:hover,
+.menu-page .filter-btn.active {
+    background: var(--pizza-gold);
+    border-color: var(--pizza-gold);
+    color: var(--pizza-dark);
+}
+
+/* SECTION TITLES */
+
+.menu-page .products-section {
+    border-bottom-color: var(--pizza-border);
+}
+
+.menu-page .products-section .hero-label,
+.menu-page .menu-section-heading .menu-eyebrow {
+    color: var(--pizza-gold);
+}
+
+.menu-page .menu-section-heading h2 {
+    color: var(--pizza-cream);
+}
+
+.menu-page .menu-section-heading h2 span {
+    color: var(--pizza-beige);
+}
+
+.menu-page .menu-section-heading p:not(.menu-eyebrow) {
+    color: var(--pizza-muted);
+}
+
+.menu-page .section-number {
+    color: var(--pizza-gold);
+}
+
+/* PRODUCT CARDS */
+
+.menu-page .product-card {
+    background: var(--pizza-card);
+    border: 1px solid var(--pizza-border);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .22);
+}
+
+.menu-page .product-card:hover {
+    border-color: var(--pizza-gold);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .4);
+}
+
+.menu-page .product-image {
+    background: #30271e;
+}
+
+.menu-page .product-content h3 {
+    color: var(--pizza-cream);
+}
+
+.menu-page .product-content p {
+    color: var(--pizza-muted);
+}
+
+.menu-page .product-price {
+    color: var(--pizza-beige);
+}
+
+/* PRODUCT BUTTONS */
+
+.menu-page .add-btn {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+}
+
+.menu-page .add-btn:hover {
+    background: var(--pizza-beige);
+    color: var(--pizza-dark);
+}
+
+.menu-page .customize-button {
+    background: #30271e;
+    color: var(--pizza-cream);
+    border-color: var(--pizza-border);
+}
+
+.menu-page .customize-button:hover {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+    border-color: var(--pizza-gold);
+}
+
+.menu-page .favorite-button {
+    background: var(--pizza-card);
+    color: var(--pizza-muted);
+}
+
+.menu-page .favorite-button.is-favorite {
+    color: var(--pizza-gold);
+}
+
+.menu-page .product-actions .btn {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+}
+
+/* LANGUAGE SELECT */
+
+.menu-page .nav-actions .language-select {
+    background-color: var(--pizza-card);
+    color: var(--pizza-cream);
+    border-color: var(--pizza-border);
+}
+
+.menu-page .nav-actions .language-select:focus-visible {
+    outline-color: var(--pizza-gold);
+}
+
+/* CATALOG MESSAGE */
+
+.menu-page .catalog-message {
+    background: var(--pizza-card);
+    border-color: var(--pizza-border);
+    color: var(--pizza-cream);
+}
+
+/* OFFERS */
+
+.menu-page .offer-banner {
+    background:
+        radial-gradient(ellipse at top, #382b1c 0%, #211a14 55%, #171310 100%);
+    border: 1px solid var(--pizza-border);
+    color: var(--pizza-cream);
+}
+
+.menu-page .offer-heading h2 {
+    color: var(--pizza-cream);
+}
+
+.menu-page .offer-heading h2 span {
+    color: var(--pizza-beige);
+}
+
+.menu-page .offer-heading p:not(.menu-eyebrow) {
+    color: var(--pizza-muted);
+}
+
+/* CART NOTIFICATION */
+
+.menu-page .cart-notice {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+}
+
+/* PIZZA CUSTOMIZATION DIALOG */
+
+.pizza-dialog {
+    background: var(--pizza-card);
+    color: var(--pizza-cream);
+    border-color: var(--pizza-border);
+}
+
+.pizza-dialog h2 {
+    color: var(--pizza-cream);
+}
+
+.dialog-close {
+    color: var(--pizza-cream);
+}
+
+.builder-preview {
+    background: var(--pizza-card-light);
+    border-color: var(--pizza-border);
+}
+
+.builder-preview p {
+    color: var(--pizza-muted);
+}
+
+.builder-preview b,
+.basket-total b {
+    color: var(--pizza-beige);
+}
+
+.pizza-dialog form label:not(.topping-choice) {
+    color: var(--pizza-cream);
+}
+
+.pizza-dialog select,
+.pizza-dialog input:not([type=checkbox]),
+.pizza-dialog textarea {
+    background: var(--pizza-dark);
+    color: var(--pizza-cream);
+    border-color: var(--pizza-border);
+}
+
+.pizza-dialog fieldset {
+    border-color: var(--pizza-border);
+}
+
+.topping-choice {
+    background: var(--pizza-card-light);
+    color: var(--pizza-cream);
+}
+
+.topping-choice small {
+    color: var(--pizza-beige);
+}
+
+/* BASKET */
+
+.basket-line {
+    background: var(--pizza-card);
+    border-color: var(--pizza-border);
+    color: var(--pizza-cream);
+}
+
+.basket-description small {
+    color: var(--pizza-muted);
+}
+
+.basket-description b {
+    color: var(--pizza-beige);
+}
+
+.quantity-controls button {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+}
+
+.remove-line {
+    color: var(--pizza-muted);
+}
+
+.edit-line {
+    background: var(--pizza-card-light);
+    color: var(--pizza-cream);
+    border-color: var(--pizza-border);
+}
+
+.edit-line:hover {
+    border-color: var(--pizza-gold);
+    color: var(--pizza-beige);
+}
+
+.basket-total {
+    border-color: var(--pizza-border);
+}
+
+.delivery-error {
+    color: #ef927c;
+}
+
+/* STANDALONE PIZZA BUILDER AND BASKET */
+
+.standalone-page {
+    background: var(--pizza-dark);
+}
+
+.standalone-main h1 {
+    color: var(--pizza-cream);
+}
+
+.back-link {
+    color: var(--pizza-beige);
+}
+
+.back-link:hover {
+    color: var(--pizza-gold);
+}
+
+.builder-intro {
+    color: var(--pizza-muted);
+}
+
+.builder-content,
+.delivery-card {
+    background: var(--pizza-card);
+    border-color: var(--pizza-border);
+    color: var(--pizza-cream);
+}
+
+.builder-content form label:not(.topping-choice),
+.builder-content legend,
+.delivery-card h2 {
+    color: var(--pizza-cream);
+}
+
+.builder-content select,
+.delivery-card form input,
+.delivery-card form textarea {
+    background: var(--pizza-dark);
+    color: var(--pizza-cream);
+    border-color: var(--pizza-border);
+}
+
+.builder-content fieldset {
+    border-color: var(--pizza-border);
+}
+
+.builder-content .topping-choice {
+    background: var(--pizza-card-light);
+    color: var(--pizza-cream);
+}
+
+.builder-content .topping-choice input {
+    accent-color: var(--pizza-gold);
+}
+
+.builder-content .topping-choice small {
+    color: var(--pizza-beige);
+}
+
+.delivery-card > p:not(.menu-eyebrow) {
+    color: var(--pizza-muted);
+}
+
+.empty-basket {
+    background: var(--pizza-card);
+    border-color: var(--pizza-border);
+    color: var(--pizza-cream);
+}
+
+.empty-basket h2 {
+    color: var(--pizza-cream);
+}
+
+.empty-basket p {
+    color: var(--pizza-muted);
+}
+
+/* PIZZA BUILDER STEPPER */
+
+.build-stepper {
+    color: var(--pizza-muted);
+}
+
+.build-stepper span.is-current {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+}
+
+.build-stepper i {
+    color: #74634d;
+}
+
+.diagram-caption {
+    color: var(--pizza-muted);
+}
+
+/* ATELIER BUILDER */
+
+.atelier-page {
+    --ink: #f6eee4;
+    --muted: #b6a895;
+    --cream: #171310;
+    --paper: #211c17;
+    --olive: #c49a55;
+    --rust: #c49a55;
+
+    color: var(--pizza-cream);
+    background: var(--pizza-dark);
+    border-color: var(--pizza-border);
+    box-shadow: 0 18px 60px rgba(0, 0, 0, .35);
+}
+
+.atelier-header {
+    background: #100e0c;
+    color: var(--pizza-cream);
+    border-bottom: 1px solid var(--pizza-border);
+}
+
+.atelier-brand-mark {
+    border-color: var(--pizza-gold);
+    color: var(--pizza-beige);
+}
+
+.atelier-brand small {
+    color: var(--pizza-muted);
+}
+
+.atelier-top-nav button {
+    color: var(--pizza-muted);
+}
+
+.atelier-top-nav button:first-child {
+    color: var(--pizza-beige);
+    border-bottom-color: var(--pizza-gold);
+}
+
+.atelier-account {
+    color: var(--pizza-cream);
+    border-color: var(--pizza-border);
+}
+
+.atelier-receipt {
+    background: var(--pizza-card);
+    border-color: var(--pizza-border);
+}
+
+.atelier-kicker {
+    color: var(--pizza-gold);
+}
+
+.atelier-receipt h1 {
+    color: var(--pizza-cream);
+}
+
+.atelier-order-ref,
+.atelier-delivery {
+    color: var(--pizza-muted);
+}
+
+.atelier-receipt-lines {
+    border-color: var(--pizza-border);
+}
+
+.atelier-receipt-lines > div {
+    border-color: var(--pizza-border);
+}
+
+.atelier-receipt-lines span {
+    color: var(--pizza-muted);
+}
+
+.atelier-receipt-lines strong {
+    color: var(--pizza-cream);
+}
+
+.atelier-receipt-lines .atelier-topping-summary strong {
+    color: var(--pizza-beige);
+}
+
+.atelier-delivery button {
+    color: var(--pizza-muted);
+    border-color: var(--pizza-border);
+}
+
+.atelier-delivery button.is-selected {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+    border-color: var(--pizza-gold);
+}
+
+.atelier-total {
+    border-color: var(--pizza-border);
+}
+
+.atelier-total span {
+    color: var(--pizza-muted);
+}
+
+.atelier-total strong {
+    color: var(--pizza-beige);
+}
+
+.atelier-box-button {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+}
+
+.atelier-box-button:hover {
+    background: var(--pizza-beige);
+}
+
+.atelier-footnote {
+    color: var(--pizza-muted);
+}
+
+.atelier-stage {
+    background:
+        radial-gradient(ellipse at 50% 52%, #382d20 0%, #292118 48%, #1c1712 100%);
+}
+
+.atelier-stage-heading > span {
+    color: var(--pizza-gold);
+}
+
+.atelier-stage-heading h2 {
+    color: var(--pizza-cream);
+}
+
+.atelier-stage-heading p,
+.atelier-stage .diagram-caption {
+    color: var(--pizza-muted);
+}
+
+.atelier-spin {
+    background: var(--pizza-card);
+    color: var(--pizza-cream);
+    border-color: var(--pizza-border);
+}
+
+.atelier-spin:hover {
+    border-color: var(--pizza-gold);
+    color: var(--pizza-beige);
+}
+
+.atelier-stepper {
+    color: var(--pizza-muted);
+}
+
+.atelier-stepper .is-done {
+    color: var(--pizza-beige);
+}
+
+.atelier-stepper .is-active {
+    color: var(--pizza-dark);
+    background: var(--pizza-gold);
+}
+
+.atelier-pantry {
+    background: var(--pizza-card);
+    border-color: var(--pizza-border);
+}
+
+.atelier-pantry-heading h2 {
+    color: var(--pizza-cream);
+}
+
+.atelier-pantry-heading p:not(.atelier-kicker) {
+    color: var(--pizza-muted);
+}
+
+.atelier-olive {
+    color: var(--pizza-beige);
+    background: #382d20;
+}
+
+.atelier-category-tabs {
+    background: #171310;
+}
+
+.atelier-category-tabs button {
+    color: var(--pizza-muted);
+}
+
+.atelier-category-tabs button.is-current {
+    background: var(--pizza-gold);
+    color: var(--pizza-dark);
+}
+
+.atelier-ingredient {
+    background: #29221b;
+    border-color: var(--pizza-border);
+    color: var(--pizza-cream);
+}
+
+.atelier-ingredient:hover {
+    box-shadow: 0 7px 14px rgba(0, 0, 0, .3);
+}
+
+.atelier-ingredient.is-selected {
+    background: #382d20;
+    border-color: var(--pizza-gold);
+    box-shadow: inset 0 0 0 1px var(--pizza-gold);
+}
+
+.atelier-ingredient-image {
+    background: #171310;
+}
+
+.atelier-ingredient-image i {
+    color: var(--pizza-dark);
+    background: var(--pizza-cream);
+}
+
+.atelier-ingredient.is-selected .atelier-ingredient-image i {
+    color: var(--pizza-dark);
+    background: var(--pizza-gold);
+}
+
+.atelier-ingredient small {
+    color: var(--pizza-beige);
+}
+
+.atelier-pantry-note {
+    color: var(--pizza-muted);
+}
+
+/* FOOTER */
+
+.menu-page footer {
+    background: #100e0c;
+    color: var(--pizza-cream);
+    border-top: 1px solid var(--pizza-border);
+}
+
+.menu-page footer .copyright {
+    color: var(--pizza-muted);
+}
+
+/* ACCESSIBILITY */
+
+.menu-page button:focus-visible,
+.standalone-page button:focus-visible,
+.atelier-page button:focus-visible {
+    outline: 2px solid var(--pizza-gold);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   MENU HERO - ANIMATED VIDEO BACKGROUND
+========================================= */
+
+.menu-page .menu-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 520px;
+    background: #171310 !important;
+}
+
+/* VIDEO */
+
+.menu-page .menu-hero-video {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* DARK OVERLAY */
+
+.menu-page .menu-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(15, 12, 9, .82),
+        rgba(15, 12, 9, .48),
+        rgba(15, 12, 9, .75)
+    );
+}
+
+/* TEXT ABOVE VIDEO */
+
+.menu-page .menu-hero-content {
+    position: relative;
+    z-index: 1;
+    width: min(750px, 92%);
+    margin: auto;
+    padding: 35px 15px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .menu-page .menu-hero {
+        min-height: 420px;
+    }
+}
+
+/* FIX VIDEO LAYERS */
+.menu-page .menu-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #171310 !important;
+}
+
+.menu-page .menu-hero-video {
+    z-index: 0;
+}
+
+.menu-page .menu-hero::before {
+    z-index: 1;
+}
+
+.menu-page .menu-hero-content {
+    position: relative;
+    z-index: 2;
+}

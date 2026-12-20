@@ -1,18 +1,119 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Basket | Pizza Pete's</title>
-  <link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/menu.css"><link rel="stylesheet" href="/css/theme.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Basket | Pizza Pete's</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/theme.css">
 </head>
+
 <body class="menu-page standalone-page cart-page">
-  <header class="navbar"><a href="/index.html" class="logo">PIZZA <span>PETE'S.</span></a><ul class="nav-links" id="navLinks"><li><a href="/index.html">Home</a></li><li><a href="/menu.html">Menu</a></li></ul><div class="nav-actions"><a href="/menu.html#pizzas" class="btn btn-primary">Keep shopping</a><button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button></div></header>
-  <main class="standalone-main"><a class="back-link" href="/menu.html">← Back to menu</a><div class="standalone-grid"><section><p class="menu-eyebrow">YOUR SELECTION</p><h1>Your basket</h1><div id="cartContent"><p>Loading your basket…</p></div></section><aside class="delivery-card"><p class="menu-eyebrow">DELIVERY</p><h2>Almost there</h2><p>Review your items, then continue to checkout.</p><button class="btn btn-primary" id="checkout">Continue to delivery</button><form id="deliveryForm" hidden>
-    <label>Delivery address<input name="address" required autocomplete="street-address" placeholder="Street and number"></label>
-    <label>Phone number<input name="phone" required autocomplete="tel" type="tel" placeholder="Your phone number"></label>
-    <label>Delivery notes<textarea name="notes" rows="3" placeholder="Door code, floor, or other notes"></textarea></label>
-    <p class="delivery-error" id="deliveryError"></p><button class="btn btn-primary" value="confirm">Confirm order</button>
-  </form></aside></div></main>
-  <script src="/js/main.js?v=20261203-theme"></script><script src="/js/menu.js?v=20261203-brand"></script>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            PIZZA <span>PETE'S.</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="menu.html#pizzas" class="btn btn-primary">
+                Keep shopping
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                ☰
+            </button>
+        </div>
+    </header>
+
+    <main class="standalone-main">
+
+        <a class="back-link" href="menu.html">
+            ← Back to menu
+        </a>
+
+        <div class="standalone-grid">
+
+            <section>
+                <p class="menu-eyebrow">YOUR SELECTION</p>
+
+                <h1>Your basket</h1>
+
+                <div id="cartContent">
+                    <p>Loading your basket…</p>
+                </div>
+            </section>
+
+            <aside class="delivery-card">
+
+                <p class="menu-eyebrow">DELIVERY</p>
+
+                <h2>Almost there</h2>
+
+                <p>
+                    Review your items, then continue to checkout.
+                </p>
+
+                <button class="btn btn-primary" id="checkout">
+                    Continue to delivery
+                </button>
+
+                <form id="deliveryForm" hidden>
+
+                    <label>
+                        Delivery address
+                        <input
+                            name="address"
+                            required
+                            autocomplete="street-address"
+                            placeholder="Street and number"
+                        >
+                    </label>
+
+                    <label>
+                        Phone number
+                        <input
+                            name="phone"
+                            required
+                            autocomplete="tel"
+                            type="tel"
+                            placeholder="Your phone number"
+                        >
+                    </label>
+
+                    <label>
+                        Delivery notes
+                        <textarea
+                            name="notes"
+                            rows="3"
+                            placeholder="Door code, floor, or other notes"
+                        ></textarea>
+                    </label>
+
+                    <p class="delivery-error" id="deliveryError"></p>
+
+                    <button class="btn btn-primary" value="confirm">
+                        Confirm order
+                    </button>
+
+                </form>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <script src="js/main.js?v=20261203-theme"></script>
+    <script src="js/menu.js?v=20261203-brand"></script>
+
 </body>
 </html>

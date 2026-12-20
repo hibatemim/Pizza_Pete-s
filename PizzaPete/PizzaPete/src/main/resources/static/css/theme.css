@@ -1,3 +1,4 @@
+
 :root {
   color-scheme: light;
   --pp-page: #fff8ed;
@@ -6,8 +7,8 @@
   --pp-text: #302017;
   --pp-muted: #806e5d;
   --pp-line: #eadfcc;
-  --pp-tomato: #e65a42;
-  --pp-accent: #efa64c;
+  --pp-tomato: #9b7040;
+  --pp-accent: #c49a55;
 }
 
 html[data-theme="dark"] {
@@ -18,8 +19,8 @@ html[data-theme="dark"] {
   --pp-text: #f6eee4;
   --pp-muted: #c4b3a2;
   --pp-line: #493b30;
-  --pp-tomato: #f16c50;
-  --pp-accent: #e8a351;
+  --pp-tomato: #c49a55;
+  --pp-accent: #d5ae6b;
 }
 
 html[data-theme="dark"] body {
@@ -84,9 +85,19 @@ html[data-theme="dark"] :is(.menu-page footer, footer) {
   transition: transform .18s ease, background-color .18s ease;
 }
 
-.theme-toggle:hover { transform: translateY(-1px); background: var(--pp-card); }
-.nav-actions .theme-toggle { margin-inline: 4px; }
-.navbar > .theme-toggle { margin-left: auto; margin-right: 16px; }
+.theme-toggle:hover {
+  transform: translateY(-1px);
+  background: var(--pp-card);
+}
+
+.nav-actions .theme-toggle {
+  margin-inline: 4px;
+}
+
+.navbar > .theme-toggle {
+  margin-left: auto;
+  margin-right: 16px;
+}
 
 html[data-theme="dark"] .video-background {
   background-color: #171310;
@@ -119,24 +130,86 @@ html:not([data-theme="dark"]) .auth-card {
   box-shadow: 0 25px 80px rgba(48, 32, 23, .18);
 }
 
-html:not([data-theme="dark"]) :is(.form-heading h2, .welcome-section h1, .back-home) { color: var(--pp-text); }
-html:not([data-theme="dark"]) :is(.form-heading p, .welcome-text, .quote) { color: var(--pp-muted); }
-html:not([data-theme="dark"]) .input-group label { color: var(--pp-text); }
-html:not([data-theme="dark"]) .input-group input { background: #fff; color: var(--pp-text); border-color: var(--pp-line); }
+html:not([data-theme="dark"]) :is(.form-heading h2, .welcome-section h1, .back-home) {
+  color: var(--pp-text);
+}
+
+html:not([data-theme="dark"]) :is(.form-heading p, .welcome-text, .quote) {
+  color: var(--pp-muted);
+}
+
+html:not([data-theme="dark"]) .input-group label {
+  color: var(--pp-text);
+}
+
+html:not([data-theme="dark"]) .input-group input {
+  background: #fff;
+  color: var(--pp-text);
+  border-color: var(--pp-line);
+}
 
 html:not([data-theme="dark"]) body.home-page {
   background: var(--pp-page);
   color: var(--pp-text);
 }
 
-html:not([data-theme="dark"]) body.home-page .navbar { background: var(--pp-page); }
-html:not([data-theme="dark"]) body.home-page .home-hero { background-color: var(--pp-page); }
-html:not([data-theme="dark"]) body.home-page .hero-overlay { background: linear-gradient(90deg, rgba(255,248,237,.91), rgba(255,248,237,.56)); }
-html:not([data-theme="dark"]) body.home-page :is(.hero-copy, .hero-copy h1, .hero-description, .hero-subtitle, .hero-text-link, .tag-line, .home-page .navbar a) { color: var(--pp-text); }
-html:not([data-theme="dark"]) body.home-page :is(.category-card, .home-promo) { background-color: var(--pp-card); color: var(--pp-text); border-color: var(--pp-line); }
-html:not([data-theme="dark"]) body.home-page :is(.featured-section, .home-promo) { color: var(--pp-text); }
+html:not([data-theme="dark"]) body.home-page .navbar {
+  background: var(--pp-page);
+}
+
+html:not([data-theme="dark"]) body.home-page .home-hero {
+  background-color: var(--pp-page);
+}
+
+html:not([data-theme="dark"]) body.home-page :is(.hero-copy, .hero-copy h1, .hero-description, .hero-subtitle, .hero-text-link, .tag-line, .home-page .navbar a) {
+  color: var(--pp-text);
+}
+
+html:not([data-theme="dark"]) body.home-page :is(.category-card, .home-promo) {
+  background-color: var(--pp-card);
+  color: var(--pp-text);
+  border-color: var(--pp-line);
+}
+
+html:not([data-theme="dark"]) body.home-page :is(.featured-section, .home-promo) {
+  color: var(--pp-text);
+}
 
 @media (max-width: 500px) {
-  .navbar > .theme-toggle { margin-right: 8px; }
-  .theme-toggle { width: 36px; height: 36px; flex-basis: 36px; }
+  .navbar > .theme-toggle {
+    margin-right: 8px;
+  }
+
+  .theme-toggle {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+  }
+}
+
+/* HOME VIDEO - ORIGINAL COLORS */
+
+body.home-page .home-hero {
+  background: transparent !important;
+  filter: none !important;
+}
+
+body.home-page .home-hero .home-video {
+  filter: none !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+}
+
+body.home-page .home-hero .hero-overlay,
+body.home-page .home-hero .overlay {
+  display: none !important;
+  background: transparent !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+body.home-page .home-hero::before,
+body.home-page .home-hero::after {
+  content: none !important;
+  display: none !important;
 }

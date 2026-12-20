@@ -1,4 +1,3 @@
-const tokenKey = "pizza_token";
 async function submit(path, data, button) {
   button.disabled = true;
   try {

@@ -1,265 +1,211 @@
-
 <!DOCTYPE html>
-<html lang="fr">
-
+<html lang="en">
 <head>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pizza Pete's - Fresh pizza, bold taste.">
+    <title>Pizza Pete's | Taste The Difference</title>
 
-    <meta name="description" content="Pizza Pete's : découvrez une expérience italienne authentique, des pizzas artisanales et des ingrédients frais.">
-
-    <title>Pizza Pete's | Authentic Italian Experience</title>
-
-    <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" href="/css/home.css">
-    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/home.css?v=2">
 </head>
 
 <body class="home-page">
 
-<!-- NAVIGATION -->
-
-<header class="navbar">
-
-    <a href="/index.html" class="logo">
-        PIZZA <span>PETE'S.</span>
-    </a>
-
-    <ul class="nav-links" id="navLinks">
-        <li><a href="/index.html">Accueil</a></li>
-        <li><a href="/menu.html">Notre Menu</a></li>
-        <li><a href="/menu.html#offers">Offres</a></li>
-        <li><a href="#story">À propos</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-
-    <div class="nav-actions">
-
-        <!-- LOGIN / SIGN UP -->
-        <a href="/auth.html" class="login-link">
-            <span>♙</span> Login / Sign Up
+    <!-- NAVIGATION -->
+    <header class="navbar">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <a href="index.html" class="logo">
+            PIZZA<span> PETE'S.</span>
         </a>
 
-        <!-- COMMANDER -->
-        <a href="/menu.html" class="btn btn-primary">
-            Commander ↗
-        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="menu.html">OUR MENU</a></li>
+            <li><a href="menu.html#offers">OFFERS</a></li>
+            <li><a href="#story">OUR STORY</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
-            ☰
-        </button>
+        <div class="nav-actions">
+            <a href="auth.html" class="login-link">LOGIN</a>
+            <a href="menu.html" class="btn btn-primary">ORDER NOW →</a>
 
-    </div>
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open menu">☰</button>
+        </div>
+    </header>
 
-</header>
+    <main>
 
-<main>
+        <!-- FULL SCREEN HERO -->
+        <section class="urban-hero">
 
-<!-- HERO - VIDEO BACKGROUND -->
+            <video class="urban-video" autoplay muted loop playsinline>
+                <source src="videos/pizza-hero.mp4" type="video/mp4">
+            </video>
 
-<section class="home-hero">
+            <div class="urban-overlay"></div>
 
-    <video
-        class="home-video"
-        autoplay
-        muted
-        loop
-        playsinline
-        preload="auto"
-        poster="/images/hero/home-poster.png">
-
-        <source src="https://videos.pexels.com/video-files/5906043/5906043-hd_1920_1080_25fps.mp4" type="video/mp4">
-
-        Votre navigateur ne prend pas en charge la vidéo.
-
-    </video>
-
-    <div class="hero-overlay"></div>
-
-    <div class="hero-inner">
-
-        <div class="hero-copy">
-
-            <p class="hero-tag">
-                <span class="tag-line"></span>
-                AUTHENTIC ITALIAN CUISINE
-            </p>
-
-            <h1>
-                MORE THAN<br>
-                JUST A <span>PIZZA.</span>
-            </h1>
-
-            <h2 class="hero-subtitle">
-                It's an Italian experience.
-            </h2>
-
-            <p class="hero-description">
-                Savourez l'authenticité de l'Italie à chaque bouchée.
-                Des ingrédients soigneusement sélectionnés, une pâte
-                préparée avec passion et des saveurs qui font la différence.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="/menu.html" class="btn btn-primary">
-                    EXPLORE OUR MENU <span>↗</span>
-                </a>
-
-                <a href="/menu.html#pizzas" class="hero-text-link">
-                    Discover our specialties <span>→</span>
-                </a>
-
-            </div>
-
-            <div class="hero-rating">
-
-                <span>★★★★★</span>
-
-                <p>
-                    CRAFTED WITH PASSION · SERVED WITH LOVE
+            <div class="urban-content">
+                <p class="urban-eyebrow">
+                    <span></span> WELCOME TO PIZZA PETE'S
                 </p>
 
+                <h1>
+                    THE ART OF<br>
+                    <span>REAL PIZZA.</span>
+                </h1>
+
+                <p class="urban-subtitle">
+                    NOT JUST FOOD. IT'S AN EXPERIENCE.
+                </p>
+
+                <p class="urban-description">
+                    Fresh dough. Premium ingredients.
+                    Authentic flavors. Made to make every
+                    moment unforgettable.
+                </p>
+
+                <div class="urban-actions">
+                    <a href="menu.html" class="urban-order">
+                        EXPLORE OUR MENU <span>→</span>
+                    </a>
+
+                    <a href="#story" class="urban-discover">
+                        DISCOVER MORE ↓
+                    </a>
+                </div>
             </div>
 
-        </div>
+            <div class="urban-side-label">
+                AUTHENTIC TASTE · EST. PIZZA PETE'S
+            </div>
 
-    </div>
+            <div class="urban-bottom">
+                <span>01 — FRESH INGREDIENTS</span>
+                <span>ITALIAN SOUL. URBAN STYLE.</span>
+                <span>MADE WITH PASSION</span>
+            </div>
 
-    <div class="hero-bottom-label">
-        <span>01</span>
-        <span>FRESH · DELICIOUS · AUTHENTIC</span>
-        <span>SCROLL ↓</span>
-    </div>
+        </section>
 
-</section>
+        <!-- BRAND INTRO -->
+        <section class="urban-intro" id="story">
 
-<!-- CATEGORIES -->
+            <div class="intro-left">
+                <p class="section-label">01 / THE PETE'S EXPERIENCE</p>
 
-<section class="featured-section" id="story">
+                <h2>
+                    BOLD TASTE.<br>
+                    <span>REAL PASSION.</span>
+                </h2>
+            </div>
 
-    <div class="featured-heading">
+            <div class="intro-right">
+                <p>
+                    We believe great pizza starts with great
+                    ingredients. Every detail matters, from
+                    our fresh dough to the last delicious bite.
+                </p>
 
+                <a href="menu.html">DISCOVER OUR MENU →</a>
+            </div>
+
+        </section>
+
+        <!-- FOOD CATEGORIES -->
+        <!-- FOOD CATEGORIES -->
+<section class="urban-menu">
+    <div class="menu-heading">
         <div>
-
-            <p class="eyebrow">
-                DISCOVER OUR WORLD
-            </p>
-
-            <h2>
-                Explore our <span>menu.</span>
-            </h2>
-
+            <p class="section-label">02 / MADE FOR YOUR CRAVINGS</p>
+            <h2>OUR <span>FAVORITES.</span></h2>
         </div>
+        <a href="menu.html" class="menu-all">VIEW ALL →</a>
+    </div>
 
-        <a href="/menu.html" class="view-all">
-            Voir tout le menu ↗
+    <div class="urban-grid">
+
+        <!-- PIZZAS -->
+        <article class="urban-card">
+            <img src="images/pizzas/margherita.jpg" alt="Italian pizza">
+            <div class="urban-card-info">
+                <span>01 / CLASSICS</span>
+                <h3>THE PIZZAS</h3>
+                <a href="menu.html">EXPLORE →</a>
+            </div>
+        </article>
+
+        <!-- BURGERS -->
+        <article class="urban-card">
+            <img src="images/offers/duo-experience.jpg" alt="Food experience">
+            <div class="urban-card-info">
+                <span>02 / BIG FLAVORS</span>
+                <h3>THE BURGERS</h3>
+                <a href="menu.html">EXPLORE →</a>
+            </div>
+        </article>
+
+        <!-- DRINKS -->
+        <article class="urban-card">
+            <img src="images/drinks/Aranciata%20Rossa.png" alt="Refreshing drinks">
+            <div class="urban-card-info">
+                <span>03 / PERFECT MATCH</span>
+                <h3>THE DRINKS</h3>
+                <a href="menu.html">EXPLORE →</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+        <!-- PROMOTION -->
+        <section class="urban-promo">
+
+            <div>
+                <p class="section-label">03 / SOMETHING DELICIOUS IS WAITING</p>
+
+                <h2>
+                    YOUR NEXT<br>
+                    <span>FAVORITE BITE.</span>
+                </h2>
+
+                <p>
+                    Discover our special offers and make
+                    every order a little more exciting.
+                </p>
+            </div>
+
+            <a href="menu.html#offers" class="urban-promo-btn">
+                DISCOVER OFFERS →
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="urban-footer" id="contact">
+
+        <a href="index.html" class="logo">
+            PIZZA<span> PETE'S.</span>
         </a>
 
-    </div>
+        <p>GOOD PIZZA. GREAT MOMENTS.</p>
 
-    <div class="category-grid">
+        <div class="footer-line"></div>
 
-        <article class="category-card">
-
-            <img
-                src="/images/pizzas/margherita.jpg"
-                alt="Pizza Margherita italienne"
-                loading="lazy">
-
-            <div class="category-info">
-                <p>OUR SPECIALTIES</p>
-                <h3>Our Pizzas</h3>
-                <a href="/menu.html#pizzas">DISCOVER ↗</a>
-            </div>
-
-        </article>
-
-        <article class="category-card">
-
-            <img
-                src="/images/drinks/Berry%20Fizz.png"
-                alt="Boisson Berry Fizz"
-                loading="lazy">
-
-            <div class="category-info">
-                <p>FRESH & REFRESHING</p>
-                <h3>Our Drinks</h3>
-                <a href="/menu.html#drinks">DISCOVER ↗</a>
-            </div>
-
-        </article>
-
-        <article class="category-card">
-
-            <img
-                src="/images/desserts/tiramisu.png"
-                alt="Dessert Tiramisu"
-                loading="lazy">
-
-            <div class="category-info">
-                <p>A SWEET ENDING</p>
-                <h3>Our Desserts</h3>
-                <a href="/menu.html#desserts">DISCOVER ↗</a>
-            </div>
-
-        </article>
-
-    </div>
-
-</section>
-
-<!-- PROMOTION -->
-
-<section class="home-promo">
-
-    <div>
-
-        <p class="eyebrow">
-            A SPECIAL MOMENT
+        <p class="copyright">
+            © 2026 Pizza Pete's. All rights reserved.
         </p>
 
-        <h2>
-            Good food.<br>
-            <span>Great moments.</span>
-        </h2>
+    </footer>
 
-        <p>
-            Découvrez nos offres et partagez
-            le plaisir d'une bonne pizza.
-        </p>
-
-    </div>
-
-    <a href="/menu.html#offers" class="btn btn-primary">
-        Découvrir nos offres ↗
-    </a>
-
-</section>
-
-</main>
-
-<!-- FOOTER -->
-
-<footer id="contact">
-
-    <h2 class="logo">
-        PIZZA <span>PETE'S.</span>
-    </h2>
-
-    <p>
-        Authentic taste. Unforgettable moments.
-    </p>
-
-    <p class="copyright">
-        © 2026 Pizza Pete's. All rights reserved.
-    </p>
-
-</footer>
-
-<script src="/js/main.js?v=20261203-theme"></script>
-<script src="/js/menu.js?v=20261203-brand"></script>
+    <script src="js/script.js"></script>
 
 </body>
 </html>
+
 

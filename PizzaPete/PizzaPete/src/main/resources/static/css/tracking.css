@@ -1,0 +1,295 @@
+
+/* =================================
+   PIZZA PETE'S - ORDER TRACKING
+================================= */
+
+.tracking-page {
+    background: #fff8ed;
+    color: #302017;
+    min-height: 100vh;
+}
+
+/* HERO SECTION */
+
+.tracking-main {
+    padding-bottom: 80px;
+}
+
+.tracking-hero {
+    min-height: 340px;
+    padding: 85px 20px 70px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(rgba(25, 15, 10, .78), rgba(25, 15, 10, .88)),
+        url('/images/hero/home-poster.png') center/cover no-repeat;
+}
+
+.tracking-eyebrow {
+    color: #efa64c;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.tracking-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 68px);
+    color: #fff8ed;
+    margin-bottom: 15px;
+}
+
+.tracking-hero h1 span {
+    color: #e65a42;
+    font-style: italic;
+}
+
+.tracking-hero > p:last-child {
+    color: #eaded1;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* TRACKING CARD */
+
+.tracking-container {
+    width: min(950px, 90%);
+    margin: -35px auto 0;
+    position: relative;
+    background: #fffdf8;
+    border: 1px solid #eadfcc;
+    border-radius: 16px;
+    padding: 38px;
+    box-shadow: 0 18px 50px rgba(48, 32, 23, .10);
+}
+
+.tracking-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.tracking-label {
+    color: #a18a75;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.tracking-header h2 {
+    font-family: 'Playfair Display', serif;
+    color: #302017;
+    font-size: 30px;
+    margin-bottom: 7px;
+}
+
+.tracking-date {
+    color: #806e5d;
+    font-size: 13px;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 17px;
+    border-radius: 8px;
+    background: #fff0e9;
+    color: #c34f38;
+    font-size: 12px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.tracking-divider {
+    height: 1px;
+    background: #eadfcc;
+    margin: 30px 0;
+}
+
+/* DELIVERY ESTIMATE */
+
+.delivery-estimate {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+    background: #fff5e8;
+    border: 1px solid #f0dfc8;
+    border-radius: 12px;
+}
+
+.delivery-estimate h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #302017;
+}
+
+.delivery-estimate h3 span {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    color: #806e5d;
+}
+
+.delivery-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e65a42;
+    color: white;
+    font-size: 32px;
+}
+
+/* PROGRESS */
+
+.progress-heading {
+    margin: 38px 0 25px;
+}
+
+.progress-heading h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #302017;
+    margin-bottom: 8px;
+}
+
+.progress-heading p {
+    color: #806e5d;
+    font-size: 13px;
+}
+
+.progress {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    position: relative;
+    gap: 15px;
+}
+
+.step {
+    position: relative;
+    text-align: center;
+    padding: 0 8px;
+}
+
+.step-number {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 15px;
+    border: 2px solid #e5d8c9;
+    border-radius: 50%;
+    background: #fffdf8;
+    color: #a18a75;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.step.active .step-number {
+    background: #e65a42;
+    border-color: #e65a42;
+    color: white;
+    box-shadow: 0 5px 15px rgba(230, 90, 66, .22);
+}
+
+.step h4 {
+    color: #302017;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.step p {
+    color: #9a8878;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.step.active h4 {
+    color: #c34f38;
+}
+
+/* NOTE */
+
+.tracking-note {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    background: #fff8ed;
+    border: 1px solid #eadfcc;
+    border-radius: 10px;
+}
+
+.tracking-note strong {
+    color: #302017;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+}
+
+.tracking-note p {
+    color: #806e5d;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* FOOTER */
+
+.tracking-page footer {
+    background: #21150f;
+    color: #b7a797;
+    padding: 45px 20px;
+}
+
+.tracking-page footer .logo {
+    margin-bottom: 12px;
+}
+
+.tracking-page footer p {
+    margin-top: 8px;
+}
+
+.tracking-page .copyright {
+    margin-top: 22px;
+    font-size: 11px;
+    color: #9a8878;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .tracking-container {
+        width: 92%;
+        padding: 25px 18px;
+    }
+
+    .tracking-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .progress {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 30px;
+    }
+
+    .delivery-estimate {
+        padding: 18px;
+    }
+
+    .tracking-hero {
+        min-height: 290px;
+    }
+}
+
+@media (max-width: 380px) {
+    .progress {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,3 +1,4 @@
+﻿const tokenKey = "pizza_token";
 
 // MENU MOBILE
 
@@ -9,18 +10,18 @@ if (menuToggle && navLinks) {
         navLinks.classList.toggle("active");
 
         menuToggle.textContent =
-            navLinks.classList.contains("active") ? "✕" : "☰";
+            navLinks.classList.contains("active") ? "âœ•" : "â˜°";
     });
 }
 
-// FERMER LE MENU APRÈS UN CLIC
+// FERMER LE MENU APRÃˆS UN CLIC
 
 document.querySelectorAll(".nav-links a").forEach(link => {
     link.addEventListener("click", () => {
         navLinks?.classList.remove("active");
 
         if (menuToggle) {
-            menuToggle.textContent = "☰";
+            menuToggle.textContent = "â˜°";
         }
     });
 });
@@ -47,7 +48,6 @@ document.querySelectorAll(".reveal").forEach(element => {
 });
 
 // Keep the navigation in sync with the JWT set by the sign-in page.
-const tokenKey = "pizza_token";
 function syncAccountNavigation() {
     const signedIn = Boolean(localStorage.getItem(tokenKey));
     document.querySelectorAll(".nav-actions").forEach(actions => {
@@ -93,7 +93,7 @@ function applyPizzaTheme(theme) {
     if (document.body) document.body.dataset.theme = selected;
     const button = document.querySelector("[data-theme-toggle]");
     if (button) {
-        button.textContent = selected === "dark" ? "☀" : "☾";
+        button.textContent = selected === "dark" ? "â˜€" : "â˜¾";
         button.setAttribute("aria-label", selected === "dark" ? "Switch to light theme" : "Switch to dark theme");
         button.title = selected === "dark" ? "Light theme" : "Dark theme";
     }
@@ -117,3 +117,4 @@ function installPizzaThemeToggle() {
     applyPizzaTheme(localStorage.getItem(pizzaThemeStorageKey) || "light");
 }
 installPizzaThemeToggle();
+

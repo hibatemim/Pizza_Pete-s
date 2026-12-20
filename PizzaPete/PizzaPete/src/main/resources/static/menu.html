@@ -1,152 +1,234 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Notre Menu | Pizza Pete's</title>
 
-    <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" href="/css/menu.css">
-    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/theme.css">
 </head>
 
 <body class="menu-page">
 
     <!-- NAVBAR -->
     <header class="navbar">
-        <a href="/index.html" class="logo">
+
+        <a href="index.html" class="logo">
             PIZZA <span>PETE'S.</span>
         </a>
 
         <ul class="nav-links" id="navLinks">
-            <li><a href="/index.html">Accueil</a></li>
-            <li><a href="/menu.html" class="active">Notre Menu</a></li>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="menu.html" class="active">Notre Menu</a></li>
             <li><a href="#offers">Offres</a></li>
-            <li><a href="/index.html#story">Notre Histoire</a></li>
-            <li><a href="/index.html#contact">Contact</a></li>
+            <li><a href="index.html#story">Notre Histoire</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
         </ul>
 
         <div class="nav-actions">
-            <a href="#pizzas" class="btn btn-primary">Commander ↗</a>
-            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <a href="#pizzas" class="btn btn-primary">
+                Commander â†—
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                â˜°
+            </button>
+
         </div>
     </header>
 
     <main>
 
-        <!-- HERO -->
+        <!-- HERO WITH VIDEO BACKGROUND -->
         <section class="menu-hero">
+
+            <video class="menu-hero-video" autoplay muted loop playsinline>
+                <source src="/videos/fire-background.mp4" type="video/mp4">
+            </video>
+
             <div class="menu-hero-content">
-                <p class="menu-eyebrow">FRESH · DELICIOUS · AUTHENTIC</p>
-                <h1>Discover our <span>Menu.</span></h1>
-                <p>
-                    Des recettes authentiques, des ingrédients frais
-                    et des saveurs préparées avec passion.
+
+                <p class="menu-eyebrow">
+                    FRESH Â· DELICIOUS Â· AUTHENTIC
                 </p>
+
+                <h1>
+                    Discover our <span>Menu.</span>
+                </h1>
+
+                <p>
+                    Des recettes authentiques, des ingrÃ©dients frais
+                    et des saveurs prÃ©parÃ©es avec passion.
+                </p>
+
                 <a href="#pizzas" class="menu-hero-button">
-                    Explorer le menu ↓
+                    Explorer le menu â†“
                 </a>
+
             </div>
+
         </section>
 
         <!-- CATEGORY FILTERS -->
         <section class="menu-navigation">
-            <p class="menu-small-title">EXPLORE OUR MENU</p>
+
+            <p class="menu-small-title">
+                EXPLORE OUR MENU
+            </p>
 
             <div class="menu-filters">
+
                 <button class="filter-btn active" data-filter="all">Tout</button>
                 <button class="filter-btn" data-filter="pizzas">Pizzas</button>
                 <button class="filter-btn" data-filter="drinks">Boissons</button>
-                <button class="filter-btn" data-filter="extras">Suppléments</button>
+                <button class="filter-btn" data-filter="extras">SupplÃ©ments</button>
                 <button class="filter-btn" data-filter="desserts">Desserts</button>
                 <button class="filter-btn" data-filter="favorites">Favorites</button>
                 <button class="filter-btn" data-filter="offers">Offres</button>
+
             </div>
+
         </section>
 
         <!-- PRODUCTS -->
         <div class="menu-container">
 
+            <!-- PIZZAS -->
             <section class="products-section" id="pizzas">
+
                 <div class="menu-section-heading">
+
                     <div>
                         <p class="menu-eyebrow">OUR SPECIALTIES</p>
                         <h2>Signature <span>Pizzas.</span></h2>
-                        <p>Nos pizzas préparées avec passion et des ingrédients frais.</p>
+                        <p>Nos pizzas prÃ©parÃ©es avec passion et des ingrÃ©dients frais.</p>
                     </div>
+
                     <span class="section-number">01 / 05</span>
+
                 </div>
+
                 <div class="products-grid" id="pizzaProducts"></div>
+
             </section>
 
+            <!-- DRINKS -->
             <section class="products-section" id="drinks">
+
                 <div class="menu-section-heading">
+
                     <div>
                         <p class="menu-eyebrow">FRESH & REFRESHING</p>
                         <h2>Our <span>Drinks.</span></h2>
-                        <p>Des boissons fraîches pour accompagner votre repas.</p>
+                        <p>Des boissons fraÃ®ches pour accompagner votre repas.</p>
                     </div>
+
                     <span class="section-number">02 / 05</span>
+
                 </div>
+
                 <div class="products-grid" id="drinkProducts"></div>
+
             </section>
 
+            <!-- EXTRAS -->
             <section class="products-section" id="extras">
+
                 <div class="menu-section-heading">
+
                     <div>
                         <p class="menu-eyebrow">MAKE IT YOURS</p>
                         <h2>Extra <span>Toppings.</span></h2>
                         <p>Personnalisez votre pizza selon vos envies.</p>
                     </div>
+
                     <span class="section-number">03 / 05</span>
+
                 </div>
+
                 <div class="products-grid" id="extraProducts"></div>
+
             </section>
 
+            <!-- DESSERTS -->
             <section class="products-section" id="desserts">
+
                 <div class="menu-section-heading">
+
                     <div>
                         <p class="menu-eyebrow">A SWEET ENDING</p>
                         <h2>Italian <span>Desserts.</span></h2>
-                        <p>Une touche sucrée pour terminer votre repas.</p>
+                        <p>Une touche sucrÃ©e pour terminer votre repas.</p>
                     </div>
+
                     <span class="section-number">04 / 05</span>
+
                 </div>
+
                 <div class="products-grid" id="dessertProducts"></div>
+
             </section>
 
             <!-- OFFERS -->
             <section class="offer-banner" id="offers">
+
                 <div class="offer-heading">
+
                     <p class="menu-eyebrow">SPECIAL DEALS</p>
-                    <h2>Good food. <span>Great offers.</span></h2>
-                    <p>Découvrez nos formules et profitez de nos offres gourmandes.</p>
+
+                    <h2>
+                        Good food. <span>Great offers.</span>
+                    </h2>
+
+                    <p>
+                        DÃ©couvrez nos formules et profitez de nos offres gourmandes.
+                    </p>
+
                 </div>
 
                 <span class="section-number">05 / 05</span>
 
                 <div class="products-grid" id="offerProducts"></div>
+
             </section>
 
         </div>
+
     </main>
 
     <!-- NOTIFICATION -->
     <div class="cart-notice" id="cartNotice">
-        Produit ajouté !
+        Produit ajoutÃ© !
     </div>
 
     <!-- FOOTER -->
     <footer>
-        <h2 class="logo">PIZZA <span>PETE'S.</span></h2>
-        <p>Authentic taste. Unforgettable moments.</p>
-        <p class="copyright">© 2026 Pizza Pete's. All rights reserved.</p>
+
+        <h2 class="logo">
+            PIZZA <span>PETE'S.</span>
+        </h2>
+
+        <p>
+            Authentic taste. Unforgettable moments.
+        </p>
+
+        <p class="copyright">
+            Â© 2026 Pizza Pete's. All rights reserved.
+        </p>
+
     </footer>
 
-    <script src="/js/main.js?v=20261203-theme"></script>
-    <script src="/js/menu.js?v=20261203-brand"></script>
+    <script src="js/main.js?v=20261203-theme"></script>
+    <script src="js/menu.js?v=20261203-brand"></script>
 
 </body>
 </html>
+
+
+

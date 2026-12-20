@@ -1,45 +1,141 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your profile | Pizza Pete's</title>
-  <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/menu.css">
-  <link rel="stylesheet" href="/css/profile.css">
-  <link rel="stylesheet" href="/css/theme.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your profile | Pizza Pete's</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="css/theme.css">
 </head>
+
 <body class="profile-page menu-page">
-  <header class="navbar">
-    <a href="/index.html" class="logo">PIZZA PETE<span>'S.</span></a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="/index.html">Home</a></li>
-      <li><a href="/menu.html">Menu</a></li>
-      <li><a href="/cart.html">Basket</a></li>
-    </ul>
-    <div class="nav-actions"><button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button></div>
-  </header>
-  <main class="profile-main">
-    <div class="profile-heading"><p class="menu-eyebrow">YOUR ACCOUNT</p><h1>Profile settings</h1><p>Update your contact details and profile photo.</p></div>
-    <form class="profile-card" id="profileForm">
-      <div class="profile-photo-column">
-        <div class="profile-avatar" id="avatarPreview"><span>👤</span></div>
-        <label class="profile-photo-button" for="profilePhoto">Change photo</label>
-        <input id="profilePhoto" type="file" accept="image/jpeg,image/png,image/webp" hidden>
-        <small>JPG, PNG or WebP · up to 5 MB</small>
-      </div>
-      <div class="profile-fields">
-        <label>Full name<input id="fullName" autocomplete="name" required></label>
-        <label>Email address<input id="email" type="email" autocomplete="email" readonly></label>
-        <label>Phone number<input id="phone" type="tel" autocomplete="tel"></label>
-        <label>Delivery address<textarea id="address" rows="3" autocomplete="street-address"></textarea></label>
-        <p class="profile-message" id="profileMessage" role="status"></p>
-        <button class="btn btn-primary profile-save" id="saveProfile" type="submit">Save changes</button>
-      </div>
-    </form>
-  </main>
-  <script src="/js/main.js?v=20261203-theme"></script>
-  <script src="/js/profile.js"></script>
-  <script src="/js/menu.js?v=20261203-brand"></script>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            PIZZA PETE<span>'S.</span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="cart.html">Basket</a></li>
+        </ul>
+
+        <div class="nav-actions">
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- PROFILE -->
+    <main class="profile-main">
+
+        <div class="profile-heading">
+
+            <p class="menu-eyebrow">YOUR ACCOUNT</p>
+
+            <h1>Profile settings</h1>
+
+            <p>Update your contact details and profile photo.</p>
+
+        </div>
+
+        <form class="profile-card" id="profileForm">
+
+            <!-- PROFILE PHOTO -->
+            <div class="profile-photo-column">
+
+                <div class="profile-avatar" id="avatarPreview">
+                    <span>👤</span>
+                </div>
+
+                <label class="profile-photo-button" for="profilePhoto">
+                    Change photo
+                </label>
+
+                <input
+                    id="profilePhoto"
+                    type="file"
+                    accept="image/jpeg,image/png,image/webp"
+                    hidden
+                >
+
+                <small>JPG, PNG or WebP · up to 5 MB</small>
+
+            </div>
+
+            <!-- PROFILE FIELDS -->
+            <div class="profile-fields">
+
+                <label>
+                    Full name
+                    <input
+                        id="fullName"
+                        autocomplete="name"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Email address
+                    <input
+                        id="email"
+                        type="email"
+                        autocomplete="email"
+                        readonly
+                    >
+                </label>
+
+                <label>
+                    Phone number
+                    <input
+                        id="phone"
+                        type="tel"
+                        autocomplete="tel"
+                    >
+                </label>
+
+                <label>
+                    Delivery address
+                    <textarea
+                        id="address"
+                        rows="3"
+                        autocomplete="street-address"
+                    ></textarea>
+                </label>
+
+                <p class="profile-message" id="profileMessage" role="status"></p>
+
+                <button
+                    class="btn btn-primary profile-save"
+                    id="saveProfile"
+                    type="submit"
+                >
+                    Save changes
+                </button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js?v=20261203-theme"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/menu.js?v=20261203-brand"></script>
+
 </body>
 </html>
